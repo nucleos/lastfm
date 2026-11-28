@@ -22,8 +22,7 @@ final class ScrobbeBuilderTest extends TestCase
     {
         $builder = ScrobbeBuilder::create();
 
-        $expected = [
-        ];
+        $expected = [];
         self::assertSame($expected, $builder->getQuery());
     }
 

@@ -30,7 +30,7 @@ final class EventListCrawler extends AbstractCrawler implements EventListCrawler
 
         $resultList = [];
 
-        $node->filter('.page-content section')->each(function (Crawler $node) use (&$resultList) {
+        $node->filter('.page-content section')->each(function (Crawler $node) use (&$resultList): void {
             $headingNode = $node->filter('.group-heading');
 
             $datetime = new DateTimeImmutable(trim($headingNode->text()));
